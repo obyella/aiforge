@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Order Tracking System</h1>
+
+        <section id="customer-section">
+            <h2>Customer View</h2>
+            <div class="card">
+                <h3>Place an Order</h3>
+                <button id="place-order-btn">Place New Order</button>
+                <div id="new-order-info"></div>
+            </div>
+
+            <div class="card">
+                <h3>Track Your Order</h3>
+                <div class="input-group">
+                    <input type="number" id="track-id-input" placeholder="Enter Order ID">
+                    <button id="track-btn">Track</button>
+                </div>
+                <div id="track-result">
+                    <div id="status-display"></div>
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                        <div class="steps">
+                            <div class="step" id="step-processing">Processing</div>
+                            <div class="step" id="step-out-for-delivery">Out for Delivery</div>
+                            <div class="step" id="step-delivered">Delivered</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="admin-section">
+            <h2>Admin Dashboard</h2>
+            <div class="card">
+                <h3>All Orders</h3>
+                <button id="refresh-orders-btn">Refresh Orders</button>
+                <table id="orders-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-body"></tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
